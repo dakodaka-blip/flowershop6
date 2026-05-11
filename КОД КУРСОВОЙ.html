@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Малый бизнес по продаже цветов</title>
+  <style>
+    :root{
+      --pink:#f6a9bd;
+      --pink-soft:#fde7ee;
+      --pink-dark:#e78aa4;
+      --bg:#fff7f9;
+      --text:#555;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background:var(--bg);
+      color:var(--text);
+    }
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 30px;
+      background:#fff;
+      box-shadow:0 2px 8px rgba(0,0,0,0.05);
+      position:sticky;top:0;z-index:10;
+    }
+    header h1{color:var(--pink-dark);margin:0}
+    nav button{
+      margin-left:10px;
+      padding:10px 14px;
+      border:none;
+      background:none;
+      cursor:pointer;
+      border-radius:12px;
+      transition:.2s;
+    }
+    nav button:hover{background:var(--pink-soft);color:var(--pink-dark)}
+
+    .hero{
+      text-align:center;
+      padding:90px 20px;
+    }
+    .hero h2{
+      font-size:38px;
+      color:var(--pink-dark);
+      margin-bottom:15px;
+    }
+    .hero p{
+      max-width:650px;
+      margin:0 auto 25px;
+      font-size:18px;
+    }
+
+    .btn{
+      background:var(--pink);
+      color:#fff;
+      border:none;
+      padding:12px 28px;
+      border-radius:25px;
+      cursor:pointer;
+      font-size:16px;
+      transition:.3s;
+    }
+    .btn:hover{background:var(--pink-dark)}
+
+    .section-title{
+      text-align:center;
+      font-size:28px;
+      color:var(--pink-dark);
+      margin-bottom:30px;
+    }
+
+    .services{
+      padding:50px 20px;
+    }
+    .cards{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:20px;
+    }
+    .card{
+      width:260px;
+      background:#fff;
+      padding:20px;
+      border-radius:18px;
+      text-align:center;
+      box-shadow:0 4px 12px rgba(0,0,0,0.08);
+      transition:.2s;
+    }
+    .card:hover{transform:translateY(-5px)}
+
+    .about{
+      padding:60px 20px;
+      text-align:center;
+      background:var(--pink-soft);
+    }
+
+    .cta{
+      padding:70px 20px;
+      text-align:center;
+    }
+
+    footer{
+      background:#fff;
+      padding:20px;
+      text-align:center;
+      margin-top:20px;
+      box-shadow:0 -2px 8px rgba(0,0,0,0.05);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Flower Shop</h1>
+  <nav>
+    <button onclick="scrollToBlock('home')">Главная</button>
+    <button onclick="scrollToBlock('about')">О нас</button>
+    <button onclick="scrollToBlock('services')">Услуги</button>
+    <button onclick="scrollToBlock('contacts')">Контакты</button>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h2>Малый бизнес по продаже цветов</h2>
+  <p>Красивые букеты, свежие цветы и современный подход к продажам. Создайте онлайн-присутствие и привлекайте больше клиентов.</p>
+  <button class="btn" onclick="order()">Заказать букет</button>
+</section>
+
+<section id="about" class="about">
+  <h2 class="section-title">О нашем бизнесе</h2>
+  <p>Мы — современный цветочный магазин, который предлагает свежие цветы, уникальные букеты и удобный онлайн-заказ. Наша цель — сделать покупку цветов простой и приятной.</p>
+</section>
+
+<section id="services" class="services">
+  <h2 class="section-title">Наши услуги</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Букеты на заказ</h3>
+      <p>Создаём уникальные композиции для любого случая.</p>
+    </div>
+    <div class="card">
+      <h3>Доставка</h3>
+      <p>Быстрая и аккуратная доставка по городу.</p>
+    </div>
+    <div class="card">
+      <h3>Онлайн-заказ</h3>
+      <p>Удобный выбор и оформление заказа через сайт.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Порадуйте близких уже сегодня 🌸</h2>
+  <button class="btn" onclick="start()">Начать покупку</button>
+</section>
+
+<footer id="contacts">
+  <p>Контакты: flower@mail.ru | +7 (999) 123-45-67</p>
+  <p>© 2026 Flower Shop</p>
+</footer>
+
+<script>
+  function scrollToBlock(id){
+    document.getElementById(id).scrollIntoView({behavior:'smooth'});
+  }
+
+  function order(){
+    alert('Переход к оформлению заказа (будет реализовано)');
+  }
+
+  function start(){
+    alert('Начинаем оформление покупки!');
+  }
+</script>
+
+</body>
+</html>
